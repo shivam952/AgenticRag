@@ -1,0 +1,12 @@
+model:
+  chat: qwen2.5:3b-instruct-q4_K_M   # or qwen2.5:7b-instruct-q4_K_M
+  embed: nomic-embed-text
+retrieval:
+  top_k: 8
+  rerank_top_n: 4
+paths:
+  data: data
+  storage: storage
+agent:
+  max_hops: 2        # how many re-retrievals we allow
+  history_turns: 6  

@@ -1,0 +1,14 @@
+langchain
+langchain-ollama
+langgraph
+langgraph-checkpoint-sqlite
+llama-index
+sentence-transformers
+pymupdf
+pypdf
+python-docx
+markdown-it-py
+fastapi
+uvicorn
+pyyaml
+pytest

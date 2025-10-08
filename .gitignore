@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.sqlite3
+storage/
+data/
+nltk_data/
+.cache/
